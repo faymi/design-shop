@@ -1,3 +1,5 @@
+
+
 # design-shop
 ## 前言 ##
 项目为衣服定制微型商城，支持个性化定制、下单、微信支付等基本功能
@@ -11,7 +13,7 @@
 
 ## 技术栈 ##
 
-前端：vue2 + axios + vuex + vue-router + webpack + fabric + vant
+前端：vue2 + axios + vuex + vue-router + webpack + fabric + vant + mint-ui
 本项目基于vue官网的命令行工具 (CLI)搭建项目初始架构，主要用到fabric插件来进行定制页面的功能实现，部分页面是基于vant组件编写，利用axios和后端处理数据。
 ## 功能 ##
 
